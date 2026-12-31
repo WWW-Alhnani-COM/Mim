@@ -20,6 +20,11 @@
     cover.src = config.songCover;
   }
   if (config.songPath) audio.src = config.songPath;
+  else {
+    startButton.disabled = true;
+    startButton.setAttribute('aria-disabled', 'true');
+    status.textContent = text.songMissing || 'ملف الأغنية غير مضاف حالياً.';
+  }
   function setStatus(message) { status.textContent = message; }
   function syncControls() {
     const playing = !audio.paused && !audio.ended;
