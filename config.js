@@ -1,7 +1,7 @@
 /*
  * إعدادات الموقع — عدّلي هذا الملف لإضافة صوركما والأغنية وتخصيص النصوص.
- * ضعي الصورة الشخصية في assets/images/ ثم اكتبي مسارها النسبي أدناه.
- * ضعي الأغنية في assets/audio/، واكتبي رسالة الختام وتوقيعها أدناه.
+ * ضعي الصور في جذر المشروع، واكتبي اسم الملف في المسار المناسب أدناه.
+ * عند إضافة ملف الأغنية إلى جذر المشروع، اكتبي اسمه في songPath.
  * اتركي المسارات فارغة إلى أن تجهزي ملفاتك؛ لن يُعرض أي محتوى شخصي عشوائي.
  */
 window.SURPRISE_CONFIG = {
@@ -9,13 +9,13 @@ window.SURPRISE_CONFIG = {
   relationshipStart: "2024-01-30T00:00:00", // بالتوقيت المحلي للمتصفح
   newYearDate: "01 JAN 2027",
   starCount: 16, // عدد نقاط القلب؛ غيّريه مع مراعاة تعديل عدد العبارات أدناه
-  heroBackground: "a/1000194243-cutout.png",
-  partnerImage: "a/as.jpg", // مثال: "assets/images/partner.jpg"
-  heartImage: "a/1000194246-cutout.png", 
-  songPath: "a/a.mp3", // مثال: "assets/audio/song.mp3"
+  heroBackground: "1000194243-cutout.png",
+  partnerImage: "as.jpg",
+  heartImage: "1000194246-cutout.png", 
+  songPath: "", // أضيفي اسم ملف الأغنية هنا عند توفره.
   songTitle: "أغنيتنا البس السماعه",
   songArtist: "احبك اسمعها للنهايه",
-  songCover: "a/as.jpg", // مثال: "assets/images/song-cover.jpg"
+  songCover: "as.jpg",
   greetingMessage: "عامٌ جديد يبدأ، وأجمل ما فيه أن حكايتنا ما زالت تكبر. أتمنى أن يحمل لنا 2027 أيامًا تشبه لطفك، وضحكةً تبقى قريبة من قلبي.",
   starMessages: [
     "حمدلله عليك عيوني",
